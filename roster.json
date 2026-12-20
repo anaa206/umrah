@@ -1,0 +1,21 @@
+{
+ "weekStart": "2026-12-20",
+ "weekEnd": "2026-12-26",
+ "label": "Sun 20 – Sat 26 Dec · 11–17 Rajab 1448",
+ "makkah": {
+  "asr": "Sh. Yasser Al-Dosari",
+  "dhuhr": "Sh. Badr Al-Turki",
+  "fajr": "Sh. Abdullah Al-Juhany",
+  "isha": "Sh. Badr Al-Turki",
+  "maghrib": "Sh. Faisal Ghazzawi"
+ },
+ "madinah": {
+  "asr": "Sh. Ali Al-Hudhaify",
+  "dhuhr": "Sh. Abdul Bari Al-Thubaity",
+  "fajr": "Sh. Muhammad Barhaji",
+  "isha": "Sh. Abdul Muhsin Al-Qasim",
+  "maghrib": "Sh. Salah Al-Budair"
+ },
+ "source": "https://www.watannews-sa.com/388445.html",
+ "updated": "2026-12-20T07:55:00Z"
+}
